@@ -1,0 +1,89 @@
+API Summary
+
+The API provides multiple endpoints that allow interaction with different resources such as Coffees, Employees, Files, Profiles, Shops, and Compression services. It follows a RESTful architecture, supporting standard HTTP methods like GET, POST, PUT, DELETE, PATCH, OPTIONS, and HEAD.
+
+Key Features
+
+1. Coffee Management
+
+Endpoints allow users to create, retrieve, update, and delete coffee records.
+
+Each coffee object includes:
+
+id
+
+name
+
+description
+
+Example operations:
+
+Retrieve all coffees
+
+Retrieve coffee by ID
+
+Add or update a coffee entry.
+
+2. Employee Services
+
+Provides endpoints to retrieve and update employee information.
+
+Employee data includes:
+
+firstName
+
+lastName
+
+id
+
+address (city, country, street, zip code).
+
+3. File Management
+
+Allows users to upload, retrieve, update, and delete files.
+
+File objects contain:
+
+id
+
+content
+
+contentType.
+
+4. Profile System
+
+Supports management of profiles with photos and comments.
+
+Profiles can include nested structures such as:
+
+Photos
+
+Comments on photos.
+
+5. Shop and Coffee Relationships
+
+Shops can be created, updated, retrieved, and deleted.
+
+Each shop includes:
+
+id
+
+name
+
+city
+
+country
+
+An endpoint allows retrieval of coffees available in a specific shop.
+
+6. Compression Endpoints
+
+Supports Brotli and Gzip compression testing with multiple HTTP methods.
+
+7. Echo Service
+
+Returns the provided URL input for testing request handling across HTTP methods.
+
+8. Secured Employee Endpoint
+
+Similar to the employee service but intended for secured or authenticated access.
